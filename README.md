@@ -6,9 +6,10 @@ An AI-powered personal finance planning and budgeting assistant designed to help
 
 ## Live Links & Submission Details
 
-* **Live Web Application:** https://lovable.dev/projects/d0407d41-da82-4b73-9b32-bb684cfcde33
-* **Demo Video Walkthrough:** https://drive.google.com/file/d/1U0YUyTSXFH4SZUmifyiBUtNdo22TfJ12/view?usp=drivesdk
-* **GitHub Repository:** https://github.com/blackcat550/personal_finance-advisor_bot
+* **Live Web Application:** [https://view-from-a-click.lovable.app](https://view-from-a-click.lovable.app)
+* **Demo Video Walkthrough:** [Watch Demo Video]([PASTE_YOUR_DEMO_VIDEO_LINK_HERE])
+* **GitHub Repository:** [https://github.com/blackcat550/personal_finance-advisor_bot](https://github.com/blackcat550/personal_finance-advisor_bot)
+
 ---
 
 ## Project Overview
@@ -29,26 +30,24 @@ Managing daily expenses, budgeting across essentials and discretionary spending,
 * **Income & Expense Tracking:** Log income sources and categorize daily/monthly expenses cleanly.
 * **AI-Powered Financial Advisor:** Ask personal finance questions and receive customized budgeting suggestions, cost-saving tips, and emergency fund guidance.
 * **Budget & Goal Planning:** Set monthly category limits and monitor progress toward short- and long-term savings goals.
-* **Responsive Design:** Accessible across both desktop and mobile browsers.
+* **Profile Presets:** Quick-switch financial profiles (Salaried Professional, College Student, Freelancer, Household Manager).
 
 ---
 
 ## Tech Stack
 
-* **Frontend Framework:** React, TypeScript, Vite
-* **Styling & UI:** Tailwind CSS, shadcn/ui
-* **AI & App Prototyping:** Lovable AI
+* **Frontend Framework:** React, TypeScript, Vite, TanStack Router
+* **Styling & UI:** Tailwind CSS, shadcn/ui, Lucide Icons
+* **Database & Backend:** Drizzle ORM, Supabase, AI Chat Endpoint
 * **Deployment:** Lovable Cloud (`lovable.app`)
 
 ---
 
 ## Running Locally
 
-If you wish to run the project locally after syncing the source code from Lovable:
-
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/blackcat550/personal_finance-advisor_bot.git](https://github.com/blackcat550/personal_finance-advisor_bot.git)
+git clone https://github.com/blackcat550/personal_finance-advisor_bot.git
 
 # 2. Navigate to the project directory
 cd personal_finance-advisor_bot
@@ -58,3 +57,18 @@ npm install
 
 # 4. Start the development server
 npm run dev
+```
+
+---
+
+## Author & Submission Info
+
+* **Name:** Mayuri Raut
+* **Institution:** Dr. D Y Patil College Of Engineering & Innovation, Varale, Talegaon, Pune
+* **Program:** Nasscom VIP – BFSI Domain Project
+
+---
+
+## Disclaimer
+
+This application is built as an academic/student prototype for educational and demonstration purposes only and does not constitute certified financial or investment advice.
