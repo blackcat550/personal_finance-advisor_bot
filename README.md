@@ -6,7 +6,7 @@ An AI-powered personal finance planning and budgeting assistant designed to help
 
 ## Live Links & Submission Details
 
-* **Live Web Application:** [(https://view-from-a-click.lovable.app)]
+* **Live Web Application:** [https://view-from-a-click.lovable.app]
 * **Demo Video Walkthrough:** [https://drive.google.com/file/d/1U0YUyTSXFH4SZUmifyiBUtNdo22TfJ12/view?usp=drivesdk]
 * **GitHub Repository:** [https://github.com/blackcat550/personal_finance-advisor_bot]
 
